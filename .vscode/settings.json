@@ -1,0 +1,106 @@
+{
+  "files.associations": {
+    "*.ksr": "html"
+  },
+  "workbench.settings.useSplitJSON": true,
+  // "files.autoSave": "onFocusChange",
+  "editor.tabSize": 2,
+  "editor.fontSize": 16,
+  "files.autoSaveDelay": 10004,
+  "explorer.confirmDelete": false,
+  "editor.tabCompletion": "on",
+  "docthis.authorName": "",
+  "docthis.enableHungarianNotationEvaluation": true,
+  "docthis.includeAuthorTag": true,
+  "docthis.includeDateTag": true,
+  "docthis.includeDescriptionTag": true,
+  "docthis.inferTypesFromNames": true,
+  "javascript.implicitProjectConfig.experimentalDecorators": true,
+  "js/ts.implicitProjectConfig.experimentalDecorators": true,
+  "typescript.format.insertSpaceBeforeFunctionParenthesis": true,
+  "eslint.enable": true, //是否开启vscode的eslint
+  "eslint.options": { //指定vscode的eslint所处理的文件的后缀
+    "extensions": [
+      ".js",
+      ".vue",
+      ".ts",
+      ".tsx"
+    ]
+  },
+  "eslint.validate": [ //确定校验准则
+    "javascript",
+    "javascriptreact",
+    "html",
+    "typescript",
+    "typescriptreact",
+    "vue",
+  ],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "launch": {},
+  "diffEditor.ignoreTrimWhitespace": false,
+  "emmet.triggerExpansionOnTab": true,
+  "git.enableSmartCommit": true,
+  "git.path": "C:\\Program Files\\Git\bin\\git.exe",
+  "git.confirmSync": false,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "explorer.confirmDragAndDrop": false,
+  "editor.formatOnSave": true,
+  // 注释配置
+  "fileheader.configObj": {
+    "createFileTime": false,
+    "language": {
+      "languagetest": {
+        "head": "/$$",
+        "middle": " $ @",
+        "end": " $/",
+        "functionSymbol": {
+          "head": "/** ",
+          "middle": " * @",
+          "end": " */"
+        },
+        "functionParams": "js"
+      }
+    },
+    "autoAdd": false,
+    "autoAddLine": 100,
+    "autoAlready": true,
+    "switch": {
+      "newlineAddAnnotation": true // 默认遇到换行符(\r\n \n \r)添加注释符号
+    },
+    "annotationStr": {
+      "head": "/*",
+      "middle": " * @",
+      "end": " */",
+      "use": true
+    },
+    "headInsertLine": {
+      "php": 2
+    },
+    "folderBlacklist": [
+      "node_modules"
+    ],
+    "dateFormat": "YYYY-MM-DD",
+    "functionParamsShape": [
+      "{",
+      "}"
+    ], // 函数参数外形自定义
+    "openFunctionParamsCheck": true, // 开启关闭自动提取添加函数参数
+    "functionTypeSymbol": "object", // 参数没有类型时的默认值
+    "typeParamOrder": "param type", // 参数类型 和 参数的位置自定义
+    "moveCursor": true, // 自动移动光标到Description所在行
+    "colon": [
+      ": ",
+      " "
+    ], // 更改所有文件的注释冒号
+  },
+  "fileheader.customMade": {
+    "Description": "", //文件内容描述
+    "Author": "ghb", //编辑人
+    "Date": "Do not edit", //时间
+  },
+  "liveServer.settings.port": 5502
+}
